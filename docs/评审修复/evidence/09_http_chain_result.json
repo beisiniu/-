@@ -1,0 +1,1397 @@
+{
+  "health": {
+    "version": "0.1.0",
+    "schema_version": "1.0.0",
+    "case_bundles": [
+      "amazon_almrrc13_v1",
+      "delft_1km_v1",
+      "delft_2km_v1",
+      "delft_500m_v1"
+    ],
+    "database_ready": true,
+    "dependencies": {
+      "case_bundles": "ready",
+      "roofs": "ready",
+      "receivers": "ready",
+      "routing": "ready",
+      "siting": "ready",
+      "decisions": "ready",
+      "simulation": "ready",
+      "benchmark": "ready",
+      "storage": "ready",
+      "worker": "running"
+    }
+  },
+  "cases": [
+    "amazon_almrrc13_v1",
+    "delft_1km_v1",
+    "delft_2km_v1",
+    "delft_500m_v1"
+  ],
+  "unknown_layers_status": 404,
+  "traversal_layers_status": 404,
+  "display": {
+    "render_version": "lod22-v1",
+    "tiles": 37,
+    "counts": {
+      "buildings": 812,
+      "source_buildings": 812,
+      "lod22_buildings": 812,
+      "lower_lod_buildings": 0,
+      "extruded_buildings": 0,
+      "missing_height_buildings": 0,
+      "decode_failed_buildings": 0,
+      "degraded_buildings": 0,
+      "tiles": 37,
+      "faces": 21874,
+      "vertices": 109163,
+      "triangles": 65515,
+      "roof_faces": 3760,
+      "unique_roof_ids": 3760,
+      "semantic_faces": {
+        "roof": 3760,
+        "wall": 17301,
+        "ground": 813,
+        "unknown": 0
+      },
+      "unknown_semantic_faces": 0,
+      "failed_faces": 10,
+      "failed_faces_recorded": 10,
+      "failed_faces_truncated": false,
+      "faces_with_issues": 0
+    },
+    "quality": {
+      "max_coordinate_error_m": 1.2500007869675756e-05,
+      "max_area_error_m2": 1.1368683772161603e-12,
+      "failed_faces": 10
+    },
+    "tile_status": 404,
+    "tile_sha_ok": false,
+    "bad_tile_status": 404
+  },
+  "scenario": {
+    "scenario_id": "scn-20261214T182036Z-d0d84d48",
+    "config_hash": "56e6c38e89eba806fb4032cc6eaee203b6ae4b0c96d56a3a4f91a4bdac9ea02d"
+  },
+  "scenario_idempotent": true,
+  "scenario_conflict_status": 409,
+  "screening": {
+    "keys": [
+      "candidate_soft_warnings",
+      "funnel",
+      "reason_counts",
+      "rejected_buildings",
+      "rejected_faces",
+      "soft_warning_counts"
+    ],
+    "funnel": {
+      "geometric_passed": 206,
+      "one_per_building": 103,
+      "qualified": 106,
+      "semantic_roof_faces": 3760,
+      "stratified_candidates": 60
+    },
+    "reason_counts": {
+      "AREA_TOO_SMALL": 3467,
+      "CRUISE_CLEARANCE_EXCEEDED": 1,
+      "NOT_NEAR_BUILDING_ROOF_MAX": 1645,
+      "QUALITY_INDICATOR_FALSE": 386,
+      "SUPERSEDED_BY_LARGER_FACE": 3,
+      "TILT_TOO_STEEP": 2291
+    },
+    "rejected_buildings": 709,
+    "rejected_faces": 3657,
+    "soft_warning_counts": {
+      "NODATA_FRACTIE_AHN3": 2597,
+      "NODATA_FRACTIE_AHN4": 1679,
+      "NODATA_FRACTIE_AHN5": 2789
+    }
+  },
+  "network_run": "network-20261214T182037Z-3dacc5b6",
+  "network": {
+    "routes": 3440,
+    "edges": 1800,
+    "eligible": 1244,
+    "local_edges": 21,
+    "candidates": 60,
+    "receivers": 29,
+    "local_rule": "same_roof_id",
+    "algorithm_version": "routing-1.1.0",
+    "density_unit": "persons_per_km2",
+    "missing_receiver_cells": 0
+  },
+  "sample_route": {
+    "policy": "shortest",
+    "horizontal_m": 113.30065432784181,
+    "exposure": {
+      "assumed_exposure": null,
+      "corridor_population_est": 132.02921873913908,
+      "detour_ratio": 1.0485843664076449,
+      "evaluated": true,
+      "known_exposure": 132.02921873913908,
+      "length_weighted_density": 16760.764525548646,
+      "unknown_corridor_area_fraction": 0.0,
+      "unknown_length_fraction": 0.0
+    }
+  },
+  "solutions": {
+    "random": {
+      "solution_id": "sol_30503ccf675e32d2",
+      "selected": [
+        "S-NL.IMBAG.Pand.0503100000023259-0-g2-s0-f24",
+        "S-NL.IMBAG.Pand.0503100000026675-0-g2-s0-f51"
+      ],
+      "status": 1,
+      "coverage_ratio": 0.8455459266325017,
+      "covered_weight": 2942.499795301928,
+      "total_weight": 3479.99996525419,
+      "optimality": "heuristic_not_proven",
+      "mip_gap": null,
+      "proven": "false",
+      "objective": {
+        "assignment_count": 23.0,
+        "capacity_enabled": 0.0,
+        "coverage_ratio": 0.8455459266325017,
+        "covered_weight": 2942.499795301928,
+        "k": 2.0,
+        "seed": 0.0,
+        "selected_site_count": 2.0,
+        "stage1_objective_scaled": 2942500.0,
+        "total_weight": 3479.99996525419,
+        "weight_scale": 1000.0,
+        "weight_scale_rounding_error": 0.00047892975241848034,
+        "weighted_mean_delivery_s": 281.7930025116782,
+        "weighted_service_time_s": 829175.8522081287
+      }
+    },
+    "greedy": {
+      "solution_id": "sol_2ee2b8592c2017b1",
+      "selected": [
+        "S-NL.IMBAG.Pand.0503100000001752-0-g2-s0-f25",
+        "S-NL.IMBAG.Pand.0503100000022155-0-g2-s0-f23"
+      ],
+      "status": 1,
+      "coverage_ratio": 0.8829022291441669,
+      "covered_weight": 3072.499726744548,
+      "total_weight": 3479.99996525419,
+      "optimality": "heuristic_not_proven",
+      "mip_gap": null,
+      "proven": "false",
+      "objective": {
+        "assignment_count": 24.0,
+        "capacity_enabled": 0.0,
+        "coverage_ratio": 0.8829022291441669,
+        "covered_weight": 3072.499726744548,
+        "k": 2.0,
+        "seed": 0.0,
+        "selected_site_count": 2.0,
+        "stage1_objective_scaled": 3072500.0,
+        "total_weight": 3479.99996525419,
+        "weight_scale": 1000.0,
+        "weight_scale_rounding_error": 0.00047892975241848034,
+        "weighted_mean_delivery_s": 271.13075761206863,
+        "weighted_service_time_s": 833049.1786751231
+      }
+    },
+    "milp": {
+      "solution_id": "sol_a7c8a4b75fea2345",
+      "selected": [
+        "S-NL.IMBAG.Pand.0503100000022155-0-g2-s0-f23",
+        "S-NL.IMBAG.Pand.0503100000029905-0-g2-s0-f240"
+      ],
+      "status": 0,
+      "coverage_ratio": 0.8829022291441669,
+      "covered_weight": 3072.499726744548,
+      "total_weight": 3479.99996525419,
+      "optimality": "lexicographic_optimal",
+      "mip_gap": 0.0,
+      "proven": "true",
+      "objective": {
+        "assignment_count": 24.0,
+        "capacity_enabled": 0.0,
+        "coverage_ratio": 0.8829022291441669,
+        "coverage_upper_bound": 3072.5,
+        "coverage_upper_bound_rounding_margin": 0.01436789257255441,
+        "coverage_upper_bound_scaled": 3072500.0,
+        "covered_weight": 3072.499726744548,
+        "k": 2.0,
+        "seed": 0.0,
+        "selected_site_count": 2.0,
+        "stage1_objective_scaled": 3072500.0,
+        "stage2_objective_scaled": 797241003.6390432,
+        "total_weight": 3479.99996525419,
+        "weight_scale": 1000.0,
+        "weight_scale_rounding_error": 0.00047892975241848034,
+        "weighted_mean_delivery_s": 259.47632796088,
+        "weighted_service_time_s": 797240.9467564825
+      }
+    }
+  },
+  "k_zero": {
+    "coverage_ratio": 0.0,
+    "covered_weight": 0.0,
+    "no_receiver_cell_count": 0,
+    "served_cell_count": 0,
+    "total_weight": 3479.99996525419,
+    "uncovered_by_reason": {
+      "EDGE_REJECTED:NO_PATH+UNKNOWN_POPULATION+VALIDATION_ERROR": 347.49971641497797,
+      "NOT_REACHABLE_BY_SELECTED_SITE": 3132.500248839213
+    },
+    "unknown_cell_count": 1
+  },
+  "task_set": {
+    "task_set_id": "TS-5ecf98b9d96350ce",
+    "hash": "5ecf98b9d96350ce59857d61f435c8ba0c5ac40bd38514448f662915e6a3be10",
+    "task_count": 142,
+    "expected_orders_total": 139.19999861016765
+  },
+  "simulation_run": "simulation-20261214T182045Z-1d06c1c1",
+  "simulation": {
+    "completion_rate": 0.8873239436619719,
+    "delivered": 126,
+    "delivered_sample": 126,
+    "flight_delivered": 109,
+    "local_delivered": 17,
+    "mean_delivery_s": 755.1737964821897,
+    "not_released": 0,
+    "on_time": 126,
+    "on_time_rate": 0.8873239436619719,
+    "on_time_rate_of_delivered": 1.0,
+    "overdue": 0,
+    "p90_delivery_s": 1477.018756043879,
+    "peak_queue": 6,
+    "rejected": 16,
+    "released": 142,
+    "total_drones": 4,
+    "unfinished": 0
+  },
+  "event_count": 1299,
+  "strict_event_sequence": true,
+  "decisions": {
+    "add_one": {
+      "decision_id": "dec_cb909f0acfdf2529",
+      "deltas": {
+        "benefited_cell_count": 1.0,
+        "benefited_weight": 60.0005220946649,
+        "candidates_evaluated": 58.0,
+        "coverage_ratio_after": 0.9001437586538611,
+        "coverage_ratio_before": 0.8829022291441669,
+        "coverage_ratio_delta": 0.017241529509694153,
+        "covered_weight_after": 3132.500248839213,
+        "covered_weight_before": 3072.499726744548,
+        "covered_weight_delta": 60.00052209466503,
+        "harmed_cell_count": 0.0,
+        "harmed_weight": 0.0,
+        "improved_cell_count": 0.0,
+        "incremental_proven_optimal": 1.0,
+        "lost_cell_count": 0.0,
+        "newly_covered_cell_count": 1.0,
+        "reassigned_cell_count": 0.0,
+        "replan_coverage_ratio": 0.9001437586538611,
+        "replan_coverage_ratio_delta": 0.017241529509694153,
+        "replan_covered_weight": 3132.500248839213,
+        "replan_covered_weight_delta": 60.00052209466503,
+        "replan_k": 3.0,
+        "replan_proven_optimal": 1.0,
+        "replan_shared_sites_with_parent": 2.0,
+        "replan_weighted_mean_delivery_s": 258.21597365161165,
+        "replan_weighted_mean_delivery_s_delta": -1.2603543092683367,
+        "replan_weighted_service_time_s": 808861.6017179332,
+        "weighted_mean_delivery_s_after": 258.21597365161165,
+        "weighted_mean_delivery_s_before": 259.47632796088,
+        "weighted_mean_delivery_s_delta": -1.2603543092683367,
+        "weighted_service_time_s_after": 808861.6017179332,
+        "weighted_service_time_s_before": 797240.9467564825,
+        "weighted_service_time_s_delta": 11620.654961450724,
+        "worsened_cell_count": 0.0
+      },
+      "notes": [
+        "增量建设：固定父方案站点集合后枚举新增候选（按新增覆盖、加权服务时间、站点ID依次判据），分配在 S∪{c} 上重算。",
+        "规划重设计：K+1 从头重解，站点集合可能整体变化；两者指标分列，不合并。",
+        "K+1=3 超过 siting_config.k_max=2，重设计结果仅供参考。"
+      ]
+    },
+    "force_site": {
+      "decision_id": "dec_41374828b8ae317b",
+      "deltas": {
+        "benefited_cell_count": 8.0,
+        "benefited_weight": 1079.998911517215,
+        "coverage_ratio_after": 0.8829022291441669,
+        "coverage_ratio_before": 0.8829022291441669,
+        "coverage_ratio_delta": 0.0,
+        "covered_weight_after": 3072.499726744548,
+        "covered_weight_before": 3072.499726744548,
+        "covered_weight_delta": 0.0,
+        "forced_site_already_selected": 0.0,
+        "harmed_cell_count": 15.0,
+        "harmed_weight": 1862.5008837847133,
+        "improved_cell_count": 8.0,
+        "lost_cell_count": 0.0,
+        "newly_covered_cell_count": 0.0,
+        "proven_optimal": 1.0,
+        "reassigned_cell_count": 23.0,
+        "weighted_mean_delivery_s_after": 271.13075761206863,
+        "weighted_mean_delivery_s_before": 259.47632796088,
+        "weighted_mean_delivery_s_delta": 11.65442965118865,
+        "weighted_service_time_s_after": 833049.1786751231,
+        "weighted_service_time_s_before": 797240.9467564825,
+        "weighted_service_time_s_delta": 35808.23191864067,
+        "worsened_cell_count": 15.0
+      },
+      "notes": [
+        "在同一模型上追加 x[S-NL.IMBAG.Pand.0503100000001752-0-g2-s0-f25]=1 后重解（K=2、预算、停用与权重不变）。",
+        "受益/受损为实算结果：新增覆盖与时间改善计入受益，失去覆盖与时间变差计入受损。"
+      ]
+    },
+    "outage": {
+      "decision_id": "dec_8931630b3b511224",
+      "deltas": {
+        "benefited_cell_count": 0.0,
+        "benefited_weight": 0.0,
+        "coverage_ratio_after": 0.8455459266325017,
+        "coverage_ratio_before": 0.8829022291441669,
+        "coverage_ratio_delta": -0.03735630251166522,
+        "covered_weight_after": 2942.499795301928,
+        "covered_weight_before": 3072.499726744548,
+        "covered_weight_delta": -129.99993144261998,
+        "drones_migrated": 0.0,
+        "failed_site_assigned_cell_count": 1.0,
+        "harmed_cell_count": 1.0,
+        "harmed_weight": 129.99993144261975,
+        "improved_cell_count": 0.0,
+        "lost_cell_count": 1.0,
+        "newly_covered_cell_count": 0.0,
+        "proven_optimal": 1.0,
+        "reassigned_cell_count": 0.0,
+        "receiver_unavailable": 0.0,
+        "recovered_cell_count": 0.0,
+        "recovered_weight": 0.0,
+        "remaining_site_count": 1.0,
+        "unrecoverable_cell_count": 1.0,
+        "unrecoverable_weight": 129.99993144261975,
+        "weighted_mean_delivery_s_after": 263.98089288760707,
+        "weighted_mean_delivery_s_before": 259.47632796088,
+        "weighted_mean_delivery_s_delta": 4.504564926727085,
+        "weighted_service_time_s_after": 776763.7232854039,
+        "weighted_service_time_s_before": 797240.9467564825,
+        "weighted_service_time_s_delta": -20477.223471078556,
+        "worsened_cell_count": 0.0
+      },
+      "notes": [
+        "即时恢复：只允许其余已建站重新分配，不新增站点；故障站机队随站失效，不迁移到其他站。",
+        "仅发运能力失效：接收屋顶仍然开放，只排除故障站发出的边。",
+        "排队、超时与完成率属于仿真口径，需由 simulation 模块在同一任务集上计算；本决策只给出静态重分配结果。"
+      ]
+    }
+  },
+  "outage_decision": {
+    "status": 0,
+    "selected": [
+      "S-NL.IMBAG.Pand.0503100000029905-0-g2-s0-f240"
+    ],
+    "optimality": "lexicographic_optimal",
+    "proven_optimal": "true",
+    "coverage": 0.8455459266325017
+  },
+  "outage_simulation": {
+    "completion_rate": 0.852112676056338,
+    "delivered": 121,
+    "delivered_sample": 121,
+    "flight_delivered": 109,
+    "local_delivered": 12,
+    "mean_delivery_s": 779.8703506057245,
+    "not_released": 0,
+    "on_time": 121,
+    "on_time_rate": 0.852112676056338,
+    "on_time_rate_of_delivered": 1.0,
+    "overdue": 0,
+    "p90_delivery_s": 1479.922968935709,
+    "peak_queue": 6,
+    "rejected": 21,
+    "released": 142,
+    "total_drones": 2,
+    "unfinished": 0
+  },
+  "amazon": {
+    "route_count": 13,
+    "all_passed": true,
+    "total_packages": 3129
+  },
+  "experiment_runtime_s": 15.82,
+  "experiment_run": "experiment-20261214T182049Z-d400f9c5",
+  "experiment_summary": {
+    "row_count": null,
+    "ok_count": null,
+    "failed_count": null,
+    "infeasible_count": null,
+    "time_limited_count": null,
+    "not_ok_count": null,
+    "status_counts": null,
+    "experiment_kinds": {
+      "fixed_fleet_sensitivity": "dynamic_simulation",
+      "k_budget": "static_siting",
+      "random_orders_pairing": "dynamic_simulation",
+      "service_target": "recommendation",
+      "site_outage": "dynamic_simulation",
+      "weather_levels": "static_network"
+    }
+  },
+  "fixed_fleet": [
+    {
+      "variant": "k1",
+      "status": "ok",
+      "fleet_allocation": {
+        "S-NL.IMBAG.Pand.0503100000029905-0-g2-s0-f240": 4
+      },
+      "total_drones": 4,
+      "reason": null
+    },
+    {
+      "variant": "k2",
+      "status": "ok",
+      "fleet_allocation": {
+        "S-NL.IMBAG.Pand.0503100000022155-0-g2-s0-f23": 2,
+        "S-NL.IMBAG.Pand.0503100000029905-0-g2-s0-f240": 2
+      },
+      "total_drones": 4,
+      "reason": null
+    },
+    {
+      "variant": "k3",
+      "status": "ok",
+      "fleet_allocation": {
+        "S-NL.IMBAG.Pand.0503100000022155-0-g2-s0-f23": 2,
+        "S-NL.IMBAG.Pand.0503100000023257-0-g2-s0-f28": 1,
+        "S-NL.IMBAG.Pand.0503100000029905-0-g2-s0-f240": 1
+      },
+      "total_drones": 4,
+      "reason": null
+    },
+    {
+      "variant": "k5",
+      "status": "failed",
+      "fleet_allocation": null,
+      "total_drones": null,
+      "reason": "K_EXCEEDS_FIXED_FLEET"
+    }
+  ],
+  "weather_levels": [
+    {
+      "variant": "wind5",
+      "status": "ok",
+      "evidence_status": "assumed",
+      "derived_from_sha": true
+    },
+    {
+      "variant": "wind10",
+      "status": "ok",
+      "evidence_status": "assumed",
+      "derived_from_sha": true
+    },
+    {
+      "variant": "wind15",
+      "status": "ok",
+      "evidence_status": "assumed",
+      "derived_from_sha": true
+    }
+  ],
+  "site_outage_rows": [
+    {
+      "variant": "base",
+      "status": "ok",
+      "metric_keys": [
+        "fleet",
+        "k",
+        "note",
+        "orders_per_100_residents_per_day",
+        "selected_site_count",
+        "selected_sites",
+        "simulation",
+        "simulation_metrics",
+        "simulation_result_id",
+        "solution",
+        "task_count",
+        "task_hash",
+        "task_set_id"
+      ],
+      "completion_rate": null
+    },
+    {
+      "variant": "outage_S-NL.IMBAG.Pand.0503100000029905-0-g2-s0-f240",
+      "status": "ok",
+      "metric_keys": [
+        "affected_cells",
+        "affected_cells_count",
+        "affected_tasks",
+        "baseline_metrics",
+        "baseline_solution_id",
+        "decision_id",
+        "deltas",
+        "failed_site_assigned_cell_count",
+        "fleet",
+        "k",
+        "note",
+        "notes",
+        "recovered_cell_count",
+        "recovered_ratio",
+        "recovered_tasks",
+        "remaining_site_count",
+        "remaining_sites",
+        "selected_sites"
+      ],
+      "completion_rate": null
+    }
+  ],
+  "random_orders": {
+    "rows": 10,
+    "statuses": [
+      "ok"
+    ],
+    "paired_summary": {
+      "declared_seed_count": 10,
+      "definition": "同一 seed 的同一冻结任务集上配对比较 milp 与 greedy（base_k）；配对差 = milp - greedy；确定性选址/分配只求解一次并复用，不随 seed 重复凑样本",
+      "metrics": {
+        "completion_rate": {
+          "greedy": {
+            "count": 10,
+            "max": 0.8591549295774648,
+            "mean": 0.8445258587808683,
+            "min": 0.8273381294964028,
+            "std": 0.009434069510184995
+          },
+          "milp": {
+            "count": 10,
+            "max": 0.8591549295774648,
+            "mean": 0.8445258587808683,
+            "min": 0.8273381294964028,
+            "std": 0.009434069510184995
+          },
+          "paired_delta": {
+            "count": 10,
+            "max": 0.0,
+            "mean": 0.0,
+            "min": 0.0,
+            "std": 0.0
+          }
+        },
+        "delivered": {
+          "greedy": {
+            "count": 10,
+            "max": 122.0,
+            "mean": 117.9,
+            "min": 115.0,
+            "std": 2.118962010041709
+          },
+          "milp": {
+            "count": 10,
+            "max": 122.0,
+            "mean": 117.9,
+            "min": 115.0,
+            "std": 2.118962010041709
+          },
+          "paired_delta": {
+            "count": 10,
+            "max": 0.0,
+            "mean": 0.0,
+            "min": 0.0,
+            "std": 0.0
+          }
+        },
+        "mean_delivery_s": {
+          "greedy": {
+            "count": 10,
+            "max": 1341.8997064467121,
+            "mean": 899.3946350992832,
+            "min": 684.5981681628236,
+            "std": 169.83369155436588
+          },
+          "milp": {
+            "count": 10,
+            "max": 779.8703506057245,
+            "mean": 633.7929464734626,
+            "min": 438.31858512270384,
+            "std": 110.84359203971982
+          },
+          "paired_delta": {
+            "count": 10,
+            "max": -159.37292358692298,
+            "mean": -265.60168862582066,
+            "min": -575.2591694361752,
+            "std": 123.48144271071381
+          }
+        },
+        "not_released": {
+          "greedy": {
+            "count": 10,
+            "max": 0.0,
+            "mean": 0.0,
+            "min": 0.0,
+            "std": 0.0
+          },
+          "milp": {
+            "count": 10,
+            "max": 0.0,
+            "mean": 0.0,
+            "min": 0.0,
+            "std": 0.0
+          },
+          "paired_delta": {
+            "count": 10,
+            "max": 0.0,
+            "mean": 0.0,
+            "min": 0.0,
+            "std": 0.0
+          }
+        },
+        "on_time_rate": {
+          "greedy": {
+            "count": 10,
+            "max": 0.8591549295774648,
+            "mean": 0.8445258587808683,
+            "min": 0.8273381294964028,
+            "std": 0.009434069510184995
+          },
+          "milp": {
+            "count": 10,
+            "max": 0.8591549295774648,
+            "mean": 0.8445258587808683,
+            "min": 0.8273381294964028,
+            "std": 0.009434069510184995
+          },
+          "paired_delta": {
+            "count": 10,
+            "max": 0.0,
+            "mean": 0.0,
+            "min": 0.0,
+            "std": 0.0
+          }
+        },
+        "p90_delivery_s": {
+          "greedy": {
+            "count": 10,
+            "max": 2563.348891445806,
+            "mean": 1879.749149380466,
+            "min": 1493.3589649440273,
+            "std": 294.0675732193132
+          },
+          "milp": {
+            "count": 10,
+            "max": 1999.7566228996707,
+            "mean": 1406.107183298414,
+            "min": 831.7240754788561,
+            "std": 323.5736005840638
+          },
+          "paired_delta": {
+            "count": 10,
+            "max": 44.19396169613856,
+            "mean": -473.6419660820519,
+            "min": -985.227116375889,
+            "std": 321.63294396864563
+          }
+        },
+        "peak_queue": {
+          "greedy": {
+            "count": 10,
+            "max": 10.0,
+            "mean": 7.4,
+            "min": 6.0,
+            "std": 1.1135528725660044
+          },
+          "milp": {
+            "count": 10,
+            "max": 10.0,
+            "mean": 6.4,
+            "min": 5.0,
+            "std": 1.6852299546352718
+          },
+          "paired_delta": {
+            "count": 10,
+            "max": 2.0,
+            "mean": -1.0,
+            "min": -3.0,
+            "std": 1.4142135623730951
+          }
+        },
+        "rejected": {
+          "greedy": {
+            "count": 10,
+            "max": 24.0,
+            "mean": 21.7,
+            "min": 20.0,
+            "std": 1.268857754044952
+          },
+          "milp": {
+            "count": 10,
+            "max": 24.0,
+            "mean": 21.7,
+            "min": 20.0,
+            "std": 1.268857754044952
+          },
+          "paired_delta": {
+            "count": 10,
+            "max": 0.0,
+            "mean": 0.0,
+            "min": 0.0,
+            "std": 0.0
+          }
+        },
+        "released": {
+          "greedy": {
+            "count": 10,
+            "max": 142.0,
+            "mean": 139.6,
+            "min": 137.0,
+            "std": 1.5620499351813308
+          },
+          "milp": {
+            "count": 10,
+            "max": 142.0,
+            "mean": 139.6,
+            "min": 137.0,
+            "std": 1.5620499351813308
+          },
+          "paired_delta": {
+            "count": 0,
+            "max": null,
+            "mean": null,
+            "min": null,
+            "std": null
+          }
+        },
+        "unfinished": {
+          "greedy": {
+            "count": 10,
+            "max": 0.0,
+            "mean": 0.0,
+            "min": 0.0,
+            "std": 0.0
+          },
+          "milp": {
+            "count": 10,
+            "max": 0.0,
+            "mean": 0.0,
+            "min": 0.0,
+            "std": 0.0
+          },
+          "paired_delta": {
+            "count": 10,
+            "max": 0.0,
+            "mean": 0.0,
+            "min": 0.0,
+            "std": 0.0
+          }
+        }
+      },
+      "not_ok_count": 0,
+      "note": "10 个 seed 的冻结任务文件均保存在 subruns/ 并逐行记录 task_set_id/task_hash；mean/std/min/max 只对有效数值统计（含 rejected/not_released）；配对差为 milp - greedy",
+      "ok_count": 10,
+      "paired_delta_direction": "milp_minus_greedy",
+      "row_count": 10,
+      "seed_count": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "std_definition": "population_std (ddof=0)",
+      "task_hashes": {
+        "0": "5ecf98b9d96350ce59857d61f435c8ba0c5ac40bd38514448f662915e6a3be10",
+        "1": "0522557be466f68dbeef57542103dd7674032bde31d21d923458db4ce1263beb",
+        "2": "9cb01a7a847de83bae273ca993a790a0ebf16bb5ba0d2534c24c6a8f9b33ca44",
+        "3": "ccd39de47ed370430293b3982f152333af0a049ebc2713794d964d4d7c7e4c3c",
+        "4": "b0eb44e764617f75e0faad7cbde25b4ebd14f09368be8ec0956e5692c1e98db5",
+        "5": "2947149fa1359bb8b030433be5cbed4399a3953035a4e998d63d18331993ae20",
+        "6": "e56506a2ed8ee06188cba11c7ee09c492e44655216862f9bb30c6f87dca7347d",
+        "7": "1c50951c9505c3f71e998b18228df8260753107c2f5458393429c0222ad830e7",
+        "8": "4dce70a828462aea95aa66e2443b8e689424589c5b76a3588aa8fa8dc616cfd7",
+        "9": "f0279737ab4c3a34081346bb3135b0c4a32ba14d5adb33bf34eee6643faac2db"
+      }
+    }
+  },
+  "evidence_kinds_sample": {
+    "k_budget": "static_siting",
+    "fixed_fleet_sensitivity": "dynamic_simulation",
+    "site_outage": "dynamic_simulation",
+    "weather_levels": "static_network",
+    "random_orders_pairing": "dynamic_simulation",
+    "service_target": "recommendation"
+  },
+  "service_target": {
+    "all_failed_target": false,
+    "combos": [
+      {
+        "artifacts": [
+          "subruns/023_service_target_k1_f2_solution.json",
+          "subruns/023_service_target_k1_f2_simulation.json",
+          "subruns/023_service_target_k1_f2_events.jsonl",
+          "subruns/023_service_target_k1_f2.json"
+        ],
+        "completion_rate": 0.852112676056338,
+        "coverage_ratio": 0.8455459266325017,
+        "fleet": 2,
+        "fleet_allocation": {
+          "S-NL.IMBAG.Pand.0503100000029905-0-g2-s0-f240": 2
+        },
+        "k": 1,
+        "meets_target": true,
+        "not_released": 0,
+        "on_time_rate": 0.852112676056338,
+        "optimality": "lexicographic_optimal",
+        "p90_delivery_s": 1479.922968935709,
+        "peak_queue": 6,
+        "proven_optimal": true,
+        "selected_site_count": 1,
+        "selected_sites": [
+          "S-NL.IMBAG.Pand.0503100000029905-0-g2-s0-f240"
+        ],
+        "simulation_result_id": "SIM-c629eeb616df914a",
+        "solution_id": "sol_6f498b9721b979f5",
+        "status": "ok",
+        "total_fleet": 2,
+        "unfinished": 0,
+        "variant_id": "k1_f2"
+      },
+      {
+        "artifacts": [
+          "subruns/024_service_target_k1_f4_solution.json",
+          "subruns/024_service_target_k1_f4_simulation.json",
+          "subruns/024_service_target_k1_f4_events.jsonl",
+          "subruns/024_service_target_k1_f4.json"
+        ],
+        "completion_rate": 0.852112676056338,
+        "coverage_ratio": 0.8455459266325017,
+        "fleet": 4,
+        "fleet_allocation": {
+          "S-NL.IMBAG.Pand.0503100000029905-0-g2-s0-f240": 4
+        },
+        "k": 1,
+        "meets_target": true,
+        "not_released": 0,
+        "on_time_rate": 0.852112676056338,
+        "optimality": "lexicographic_optimal",
+        "p90_delivery_s": 309.52185077330796,
+        "peak_queue": 2,
+        "proven_optimal": true,
+        "selected_site_count": 1,
+        "selected_sites": [
+          "S-NL.IMBAG.Pand.0503100000029905-0-g2-s0-f240"
+        ],
+        "simulation_result_id": "SIM-fb7816e7e2848478",
+        "solution_id": "sol_6f498b9721b979f5",
+        "status": "ok",
+        "total_fleet": 4,
+        "unfinished": 0,
+        "variant_id": "k1_f4"
+      },
+      {
+        "artifacts": [
+          "subruns/025_service_target_k1_f8_solution.json",
+          "subruns/025_service_target_k1_f8_simulation.json",
+          "subruns/025_service_target_k1_f8_events.jsonl",
+          "subruns/025_service_target_k1_f8.json"
+        ],
+        "completion_rate": 0.852112676056338,
+        "coverage_ratio": 0.8455459266325017,
+        "fleet": 8,
+        "fleet_allocation": {
+          "S-NL.IMBAG.Pand.0503100000029905-0-g2-s0-f240": 8
+        },
+        "k": 1,
+        "meets_target": true,
+        "not_released": 0,
+        "on_time_rate": 0.852112676056338,
+        "optimality": "lexicographic_optimal",
+        "p90_delivery_s": 299.29048715049066,
+        "peak_queue": 0,
+        "proven_optimal": true,
+        "selected_site_count": 1,
+        "selected_sites": [
+          "S-NL.IMBAG.Pand.0503100000029905-0-g2-s0-f240"
+        ],
+        "simulation_result_id": "SIM-a18882e0d23d6be4",
+        "solution_id": "sol_6f498b9721b979f5",
+        "status": "ok",
+        "total_fleet": 8,
+        "unfinished": 0,
+        "variant_id": "k1_f8"
+      },
+      {
+        "artifacts": [
+          "subruns/026_service_target_k2_f2_solution.json",
+          "subruns/026_service_target_k2_f2_simulation.json",
+          "subruns/026_service_target_k2_f2_events.jsonl",
+          "subruns/026_service_target_k2_f2.json"
+        ],
+        "completion_rate": 0.7535211267605634,
+        "coverage_ratio": 0.8829022291441669,
+        "fleet": 2,
+        "fleet_allocation": {
+          "S-NL.IMBAG.Pand.0503100000022155-0-g2-s0-f23": 1,
+          "S-NL.IMBAG.Pand.0503100000029905-0-g2-s0-f240": 1
+        },
+        "k": 2,
+        "meets_target": false,
+        "not_released": 0,
+        "on_time_rate": 0.38028169014084506,
+        "optimality": "lexicographic_optimal",
+        "p90_delivery_s": 18737.399289968274,
+        "peak_queue": 51,
+        "proven_optimal": true,
+        "selected_site_count": 2,
+        "selected_sites": [
+          "S-NL.IMBAG.Pand.0503100000022155-0-g2-s0-f23",
+          "S-NL.IMBAG.Pand.0503100000029905-0-g2-s0-f240"
+        ],
+        "simulation_result_id": "SIM-4ce300babeec610d",
+        "solution_id": "sol_a7c8a4b75fea2345",
+        "status": "ok",
+        "total_fleet": 2,
+        "unfinished": 19,
+        "variant_id": "k2_f2"
+      },
+      {
+        "artifacts": [
+          "subruns/027_service_target_k2_f4_solution.json",
+          "subruns/027_service_target_k2_f4_simulation.json",
+          "subruns/027_service_target_k2_f4_events.jsonl",
+          "subruns/027_service_target_k2_f4.json"
+        ],
+        "completion_rate": 0.8873239436619719,
+        "coverage_ratio": 0.8829022291441669,
+        "fleet": 4,
+        "fleet_allocation": {
+          "S-NL.IMBAG.Pand.0503100000022155-0-g2-s0-f23": 2,
+          "S-NL.IMBAG.Pand.0503100000029905-0-g2-s0-f240": 2
+        },
+        "k": 2,
+        "meets_target": true,
+        "not_released": 0,
+        "on_time_rate": 0.8873239436619719,
+        "optimality": "lexicographic_optimal",
+        "p90_delivery_s": 1477.018756043879,
+        "peak_queue": 6,
+        "proven_optimal": true,
+        "selected_site_count": 2,
+        "selected_sites": [
+          "S-NL.IMBAG.Pand.0503100000022155-0-g2-s0-f23",
+          "S-NL.IMBAG.Pand.0503100000029905-0-g2-s0-f240"
+        ],
+        "simulation_result_id": "SIM-baa132424c8af2dd",
+        "solution_id": "sol_a7c8a4b75fea2345",
+        "status": "ok",
+        "total_fleet": 4,
+        "unfinished": 0,
+        "variant_id": "k2_f4"
+      },
+      {
+        "artifacts": [
+          "subruns/028_service_target_k2_f8_solution.json",
+          "subruns/028_service_target_k2_f8_simulation.json",
+          "subruns/028_service_target_k2_f8_events.jsonl",
+          "subruns/028_service_target_k2_f8.json"
+        ],
+        "completion_rate": 0.8873239436619719,
+        "coverage_ratio": 0.8829022291441669,
+        "fleet": 8,
+        "fleet_allocation": {
+          "S-NL.IMBAG.Pand.0503100000022155-0-g2-s0-f23": 4,
+          "S-NL.IMBAG.Pand.0503100000029905-0-g2-s0-f240": 4
+        },
+        "k": 2,
+        "meets_target": true,
+        "not_released": 0,
+        "on_time_rate": 0.8873239436619719,
+        "optimality": "lexicographic_optimal",
+        "p90_delivery_s": 309.52185077330796,
+        "peak_queue": 2,
+        "proven_optimal": true,
+        "selected_site_count": 2,
+        "selected_sites": [
+          "S-NL.IMBAG.Pand.0503100000022155-0-g2-s0-f23",
+          "S-NL.IMBAG.Pand.0503100000029905-0-g2-s0-f240"
+        ],
+        "simulation_result_id": "SIM-756db530ad81811c",
+        "solution_id": "sol_a7c8a4b75fea2345",
+        "status": "ok",
+        "total_fleet": 8,
+        "unfinished": 0,
+        "variant_id": "k2_f8"
+      },
+      {
+        "artifacts": [
+          "subruns/029_service_target_k3_f2_solution.json",
+          "subruns/029_service_target_k3_f2_simulation.json",
+          "subruns/029_service_target_k3_f2_events.jsonl",
+          "subruns/029_service_target_k3_f2.json"
+        ],
+        "completion_rate": 0.13380281690140844,
+        "coverage_ratio": 0.9001437586538611,
+        "fleet": 2,
+        "fleet_allocation": {
+          "S-NL.IMBAG.Pand.0503100000022155-0-g2-s0-f23": 1,
+          "S-NL.IMBAG.Pand.0503100000023257-0-g2-s0-f28": 1,
+          "S-NL.IMBAG.Pand.0503100000029905-0-g2-s0-f240": 0
+        },
+        "k": 3,
+        "meets_target": false,
+        "not_released": 0,
+        "on_time_rate": 0.13380281690140844,
+        "optimality": "lexicographic_optimal",
+        "p90_delivery_s": 219.38361715145038,
+        "peak_queue": 109,
+        "proven_optimal": true,
+        "selected_site_count": 3,
+        "selected_sites": [
+          "S-NL.IMBAG.Pand.0503100000022155-0-g2-s0-f23",
+          "S-NL.IMBAG.Pand.0503100000023257-0-g2-s0-f28",
+          "S-NL.IMBAG.Pand.0503100000029905-0-g2-s0-f240"
+        ],
+        "simulation_result_id": "SIM-34862d0640dd7b2b",
+        "solution_id": "sol_6d065d38e73393cc",
+        "status": "ok",
+        "total_fleet": 2,
+        "unfinished": 109,
+        "variant_id": "k3_f2"
+      },
+      {
+        "artifacts": [
+          "subruns/030_service_target_k3_f4_solution.json",
+          "subruns/030_service_target_k3_f4_simulation.json",
+          "subruns/030_service_target_k3_f4_events.jsonl",
+          "subruns/030_service_target_k3_f4.json"
+        ],
+        "completion_rate": 0.7676056338028169,
+        "coverage_ratio": 0.9001437586538611,
+        "fleet": 4,
+        "fleet_allocation": {
+          "S-NL.IMBAG.Pand.0503100000022155-0-g2-s0-f23": 2,
+          "S-NL.IMBAG.Pand.0503100000023257-0-g2-s0-f28": 1,
+          "S-NL.IMBAG.Pand.0503100000029905-0-g2-s0-f240": 1
+        },
+        "k": 3,
+        "meets_target": false,
+        "not_released": 0,
+        "on_time_rate": 0.39436619718309857,
+        "optimality": "lexicographic_optimal",
+        "p90_delivery_s": 18649.115356836308,
+        "peak_queue": 51,
+        "proven_optimal": true,
+        "selected_site_count": 3,
+        "selected_sites": [
+          "S-NL.IMBAG.Pand.0503100000022155-0-g2-s0-f23",
+          "S-NL.IMBAG.Pand.0503100000023257-0-g2-s0-f28",
+          "S-NL.IMBAG.Pand.0503100000029905-0-g2-s0-f240"
+        ],
+        "simulation_result_id": "SIM-a626b9c7e4b83a7c",
+        "solution_id": "sol_6d065d38e73393cc",
+        "status": "ok",
+        "total_fleet": 4,
+        "unfinished": 19,
+        "variant_id": "k3_f4"
+      },
+      {
+        "artifacts": [
+          "subruns/031_service_target_k3_f8_solution.json",
+          "subruns/031_service_target_k3_f8_simulation.json",
+          "subruns/031_service_target_k3_f8_events.jsonl",
+          "subruns/031_service_target_k3_f8.json"
+        ],
+        "completion_rate": 0.9014084507042254,
+        "coverage_ratio": 0.9001437586538611,
+        "fleet": 8,
+        "fleet_allocation": {
+          "S-NL.IMBAG.Pand.0503100000022155-0-g2-s0-f23": 3,
+          "S-NL.IMBAG.Pand.0503100000023257-0-g2-s0-f28": 3,
+          "S-NL.IMBAG.Pand.0503100000029905-0-g2-s0-f240": 2
+        },
+        "k": 3,
+        "meets_target": true,
+        "not_released": 0,
+        "on_time_rate": 0.9014084507042254,
+        "optimality": "lexicographic_optimal",
+        "p90_delivery_s": 1475.857070887147,
+        "peak_queue": 6,
+        "proven_optimal": true,
+        "selected_site_count": 3,
+        "selected_sites": [
+          "S-NL.IMBAG.Pand.0503100000022155-0-g2-s0-f23",
+          "S-NL.IMBAG.Pand.0503100000023257-0-g2-s0-f28",
+          "S-NL.IMBAG.Pand.0503100000029905-0-g2-s0-f240"
+        ],
+        "simulation_result_id": "SIM-eb7da24582699405",
+        "solution_id": "sol_6d065d38e73393cc",
+        "status": "ok",
+        "total_fleet": 8,
+        "unfinished": 0,
+        "variant_id": "k3_f8"
+      },
+      {
+        "artifacts": [
+          "subruns/032_service_target_k5_f2_solution.json",
+          "subruns/032_service_target_k5_f2_simulation.json",
+          "subruns/032_service_target_k5_f2_events.jsonl",
+          "subruns/032_service_target_k5_f2.json"
+        ],
+        "completion_rate": 0.2605633802816901,
+        "coverage_ratio": 0.9001437586538611,
+        "fleet": 2,
+        "fleet_allocation": {
+          "S-NL.IMBAG.Pand.0503100000022155-0-g2-s0-f23": 1,
+          "S-NL.IMBAG.Pand.0503100000023257-0-g2-s0-f28": 1,
+          "S-NL.IMBAG.Pand.0503100000024732-0-g2-s0-f7": 0,
+          "S-NL.IMBAG.Pand.0503100000029905-0-g2-s0-f240": 0,
+          "S-NL.IMBAG.Pand.0503100000031615-0-g2-s0-f91": 0
+        },
+        "k": 5,
+        "meets_target": false,
+        "not_released": 0,
+        "on_time_rate": 0.2605633802816901,
+        "optimality": "lexicographic_optimal",
+        "p90_delivery_s": 219.38361715145038,
+        "peak_queue": 91,
+        "proven_optimal": true,
+        "selected_site_count": 5,
+        "selected_sites": [
+          "S-NL.IMBAG.Pand.0503100000022155-0-g2-s0-f23",
+          "S-NL.IMBAG.Pand.0503100000023257-0-g2-s0-f28",
+          "S-NL.IMBAG.Pand.0503100000024732-0-g2-s0-f7",
+          "S-NL.IMBAG.Pand.0503100000029905-0-g2-s0-f240",
+          "S-NL.IMBAG.Pand.0503100000031615-0-g2-s0-f91"
+        ],
+        "simulation_result_id": "SIM-af52eea511ed7bec",
+        "solution_id": "sol_4bc6d98a891b23d9",
+        "status": "ok",
+        "total_fleet": 2,
+        "unfinished": 91,
+        "variant_id": "k5_f2"
+      },
+      {
+        "artifacts": [
+          "subruns/033_service_target_k5_f4_solution.json",
+          "subruns/033_service_target_k5_f4_simulation.json",
+          "subruns/033_service_target_k5_f4_events.jsonl",
+          "subruns/033_service_target_k5_f4.json"
+        ],
+        "completion_rate": 0.7535211267605634,
+        "coverage_ratio": 0.9001437586538611,
+        "fleet": 4,
+        "fleet_allocation": {
+          "S-NL.IMBAG.Pand.0503100000022155-0-g2-s0-f23": 1,
+          "S-NL.IMBAG.Pand.0503100000023257-0-g2-s0-f28": 1,
+          "S-NL.IMBAG.Pand.0503100000024732-0-g2-s0-f7": 1,
+          "S-NL.IMBAG.Pand.0503100000029905-0-g2-s0-f240": 1,
+          "S-NL.IMBAG.Pand.0503100000031615-0-g2-s0-f91": 0
+        },
+        "k": 5,
+        "meets_target": false,
+        "not_released": 0,
+        "on_time_rate": 0.7535211267605634,
+        "optimality": "lexicographic_optimal",
+        "p90_delivery_s": 864.6372322375131,
+        "peak_queue": 21,
+        "proven_optimal": true,
+        "selected_site_count": 5,
+        "selected_sites": [
+          "S-NL.IMBAG.Pand.0503100000022155-0-g2-s0-f23",
+          "S-NL.IMBAG.Pand.0503100000023257-0-g2-s0-f28",
+          "S-NL.IMBAG.Pand.0503100000024732-0-g2-s0-f7",
+          "S-NL.IMBAG.Pand.0503100000029905-0-g2-s0-f240",
+          "S-NL.IMBAG.Pand.0503100000031615-0-g2-s0-f91"
+        ],
+        "simulation_result_id": "SIM-39137319b97029d5",
+        "solution_id": "sol_4bc6d98a891b23d9",
+        "status": "ok",
+        "total_fleet": 4,
+        "unfinished": 21,
+        "variant_id": "k5_f4"
+      },
+      {
+        "artifacts": [
+          "subruns/034_service_target_k5_f8_solution.json",
+          "subruns/034_service_target_k5_f8_simulation.json",
+          "subruns/034_service_target_k5_f8_events.jsonl",
+          "subruns/034_service_target_k5_f8.json"
+        ],
+        "completion_rate": 0.9014084507042254,
+        "coverage_ratio": 0.9001437586538611,
+        "fleet": 8,
+        "fleet_allocation": {
+          "S-NL.IMBAG.Pand.0503100000022155-0-g2-s0-f23": 2,
+          "S-NL.IMBAG.Pand.0503100000023257-0-g2-s0-f28": 2,
+          "S-NL.IMBAG.Pand.0503100000024732-0-g2-s0-f7": 2,
+          "S-NL.IMBAG.Pand.0503100000029905-0-g2-s0-f240": 1,
+          "S-NL.IMBAG.Pand.0503100000031615-0-g2-s0-f91": 1
+        },
+        "k": 5,
+        "meets_target": true,
+        "not_released": 0,
+        "on_time_rate": 0.9014084507042254,
+        "optimality": "lexicographic_optimal",
+        "p90_delivery_s": 534.1679572766872,
+        "peak_queue": 2,
+        "proven_optimal": true,
+        "selected_site_count": 5,
+        "selected_sites": [
+          "S-NL.IMBAG.Pand.0503100000022155-0-g2-s0-f23",
+          "S-NL.IMBAG.Pand.0503100000023257-0-g2-s0-f28",
+          "S-NL.IMBAG.Pand.0503100000024732-0-g2-s0-f7",
+          "S-NL.IMBAG.Pand.0503100000029905-0-g2-s0-f240",
+          "S-NL.IMBAG.Pand.0503100000031615-0-g2-s0-f91"
+        ],
+        "simulation_result_id": "SIM-acc506b671527b8f",
+        "solution_id": "sol_4bc6d98a891b23d9",
+        "status": "ok",
+        "total_fleet": 8,
+        "unfinished": 0,
+        "variant_id": "k5_f8"
+      }
+    ],
+    "definition": "枚举 (K, F) 组合：MILP 求解 K 站 → 按 D11 商/余数规则把 F 架分配到实际选中站（site_id 升序，base=F//n，rem=F%n，前 rem 站 base+1）→ 同一冻结任务集仿真",
+    "note": "仅对所枚举组合、选址方法与机队分配规则负责；不宣称全局联合最优；无成本来源不比较货币成本",
+    "pareto_definition": "目标向量 = [completion_rate↑, on_time_rate↑, peak_queue↓, total_fleet↓, selected_site_count↓]；x 被 y 严格支配当且仅当 y 在所有目标上不劣且至少一项严格更优；完全相等（无严格支配）的组合都保留在前沿；仅 status 为 ok/time_limited 且指标完整的组合参与",
+    "pareto_front": [
+      "k1_f2",
+      "k1_f4",
+      "k1_f8",
+      "k2_f4",
+      "k2_f8",
+      "k3_f8",
+      "k5_f8"
+    ],
+    "qualified": [
+      "k1_f2",
+      "k1_f4",
+      "k1_f8",
+      "k2_f4",
+      "k2_f8",
+      "k3_f8",
+      "k5_f8"
+    ],
+    "targets": {
+      "completion_rate": 0.8,
+      "on_time_rate": null
+    },
+    "task_hash": "5ecf98b9d96350ce59857d61f435c8ba0c5ac40bd38514448f662915e6a3be10",
+    "task_set_file": "task_set.json",
+    "task_set_id": "TS-5ecf98b9d96350ce"
+  },
+  "experiment_artifacts": [
+    "000_k_budget_k1.json",
+    "000_k_budget_k1_solution.json",
+    "001_k_budget_k2.json",
+    "001_k_budget_k2_solution.json",
+    "002_k_budget_k3.json",
+    "002_k_budget_k3_solution.json",
+    "003_k_budget_k5.json",
+    "003_k_budget_k5_solution.json",
+    "004_fixed_fleet_sensitivity_k1.json",
+    "004_fixed_fleet_sensitivity_k1_events.jsonl",
+    "004_fixed_fleet_sensitivity_k1_simulation.json",
+    "004_fixed_fleet_sensitivity_k1_solution.json"
+  ],
+  "subrun_files_written": 171,
+  "task_identity_ABA": {
+    "scenario_a": "scn-20261214T182036Z-d0d84d48",
+    "scenario_b": "scn-20261214T182109Z-38d7c550",
+    "same_task_set_id": true,
+    "sim_with_a_solution_after_b": "succeeded",
+    "sim_result_ok": true
+  },
+  "export": {
+    "export_id": "exp-20261214T182111Z-a3056b28",
+    "artifact_id": "art-4a82b794b5f442b28315db0c6cbc78fb",
+    "filename": "lowair-export-exp-20261214T182111Z-a3056b28.zip",
+    "bytes": 982621,
+    "sha256": "10a44b508aad0fcc460a911ffc4e6ac28d05ec069a19bf3cea17881d58ac6219",
+    "file_count": 160,
+    "manifest_version": "2",
+    "package_type": "report_package",
+    "recompute_capable": false,
+    "missing_for_recompute": [
+      "run decision-20261214T182046Z-b32128b4 (decision): offline replay does not verify decision runs",
+      "run decision-20261214T182047Z-37ad996f (decision): offline replay does not verify decision runs",
+      "run decision-20261214T182047Z-bf8b454a (decision): offline replay does not verify decision runs",
+      "run benchmark-20261214T182048Z-26cb7e5f (benchmark): offline replay does not verify benchmark runs",
+      "run experiment-20261214T182049Z-d400f9c5 (experiment): offline replay does not verify experiment runs"
+    ],
+    "run_ids": [
+      "network-20261214T182037Z-3dacc5b6",
+      "siting-20261214T182042Z-2fee2052",
+      "siting-20261214T182043Z-d649a91f",
+      "siting-20261214T182044Z-4b879b57",
+      "siting-20261214T182045Z-37d9538c",
+      "task_set-20261214T182045Z-ba2463c5",
+      "simulation-20261214T182045Z-1d06c1c1",
+      "decision-20261214T182046Z-b32128b4",
+      "decision-20261214T182047Z-37ad996f",
+      "decision-20261214T182047Z-bf8b454a",
+      "simulation-20261214T182047Z-81cae37a",
+      "benchmark-20261214T182048Z-26cb7e5f",
+      "experiment-20261214T182049Z-d400f9c5",
+      "task_set-20261214T182110Z-f0633f24",
+      "simulation-20261214T182110Z-5548d116"
+    ],
+    "parent_runs_added": null
+  },
+  "export_sha_ok": true,
+  "export_manifest": {
+    "manifest_version": "2",
+    "package_type": "report_package",
+    "recompute_capable": false,
+    "members": 159,
+    "has_scenario": true,
+    "algorithm_versions": {
+      "routing": "routing-1.1.0",
+      "simulation_engine": "lowair.simulation.engine/1",
+      "siting": "siting_v1",
+      "task_generator": "lowair.simulation.tasks/1"
+    },
+    "run_ids_count": 15,
+    "all_member_hashes_ok": true,
+    "zip_entries": 160
+  },
+  "tampered_export_rejected": true,
+  "tampered_export_error": "ZipGuardError: member size mismatch for 'metrics/network-20261214T182037Z-3dacc5b6_metrics.json': manifest=1074 actual=17",
+  "replay": {
+    "exit": 1,
+    "runtime_s": 0.65,
+    "stdout_tail": "",
+    "stderr_tail": "ns; run decision-20261214T182047Z-37ad996f (decision): offline replay does not verify decision runs; run decision-20261214T182047Z-bf8b454a (decision): offline replay does not verify decision runs; run benchmark-20261214T182048Z-26cb7e5f (benchmark): offline replay does not verify benchmark runs; run experiment-20261214T182049Z-d400f9c5 (experiment): offline replay does not verify experiment runs\n",
+    "ok": false,
+    "checks_total": 0,
+    "checks_failed": []
+  },
+  "frozen_tamper_http": {
+    "status": 409,
+    "body": "{\"code\":\"STALE_INPUT\",\"message\":\"frozen scenario integrity check failed: candidate_set_hash (旧场景需重建)\",\"details\":{\"scenario_id\":\"scn-20261214T182036Z-d0d84d48\",\"failures\":[{\"check\":\"candidate_set_hash\""
+  },
+  "oversize_body": {
+    "status": 413,
+    "body": "{\"code\": \"VALIDATION_ERROR\", \"message\": \"request body too large\", \"details\": {\"reason\": \"body_too_large\"}, \"retryable\": false}"
+  },
+  "status": "completed",
+  "run_ids": [
+    "network-20261214T182037Z-3dacc5b6",
+    "siting-20261214T182042Z-2fee2052",
+    "siting-20261214T182043Z-d649a91f",
+    "siting-20261214T182044Z-4b879b57",
+    "siting-20261214T182045Z-37d9538c",
+    "task_set-20261214T182045Z-ba2463c5",
+    "simulation-20261214T182045Z-1d06c1c1",
+    "decision-20261214T182046Z-b32128b4",
+    "decision-20261214T182047Z-37ad996f",
+    "decision-20261214T182047Z-bf8b454a",
+    "simulation-20261214T182047Z-81cae37a",
+    "benchmark-20261214T182048Z-26cb7e5f",
+    "experiment-20261214T182049Z-d400f9c5",
+    "task_set-20261214T182110Z-f0633f24",
+    "simulation-20261214T182110Z-5548d116"
+  ]
+}

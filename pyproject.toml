@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lowair"
+version = "0.1.0"
+description = "低空物流网络规划实验室：基于开放三维城市数据的起降点选址、风险感知航线与网络韧性评估"
+requires-python = ">=3.14"
+dependencies = [
+    "numpy==2.4.6",
+    "scipy==1.18.0",
+    "shapely==2.2.0",
+    "pyproj==3.8.0",
+    "fastapi==0.121.2",
+    "uvicorn==0.40.0",
+    "pydantic==2.12.4",
+    "simpy==4.1.2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.0.1", "httpx==0.28.1"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"

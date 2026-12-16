@@ -1,0 +1,159 @@
+{
+  "smoothing_risk_cost": {
+    "raw": {
+      "path_ok": true,
+      "length_m": 241.4213562373095,
+      "generalized_cost": 241.66277759354682,
+      "high_population_crossing_m": 0.0
+    },
+    "smoothed": {
+      "path_ok": true,
+      "length_m": 225.5187766889601,
+      "generalized_cost": 1203.3972959462671,
+      "high_population_crossing_m": 97.77507755581738
+    }
+  },
+  "same_building_tower": {
+    "path_ok": true,
+    "issue": "ok",
+    "reported_conflicts": 0,
+    "tower_crossing_at_40m": 14.08615465932487,
+    "path": [
+      [
+        30.0,
+        100.0,
+        15.0
+      ],
+      [
+        30.0,
+        100.0,
+        40.0
+      ],
+      [
+        27.5,
+        97.5,
+        40.0
+      ],
+      [
+        77.5,
+        97.5,
+        40.0
+      ],
+      [
+        100.0,
+        100.0,
+        40.0
+      ],
+      [
+        100.0,
+        100.0,
+        20.0
+      ]
+    ]
+  },
+  "false_optimality": {
+    "label": "tolerance_optimal",
+    "gap": 0.1875,
+    "proven_optimal": 1.0,
+    "covered_weight": 16.0,
+    "exact_covered_weight": 19.0
+  },
+  "forced_site_outage": {
+    "parent_sites": [
+      "S1",
+      "S2"
+    ],
+    "status": 4,
+    "coverage": 0.0,
+    "stage_status": {
+      "strategy": "milp:outage",
+      "algorithm_version": "siting_v1",
+      "network_input_hash": "e87caeaa6f0b61cf011971af8c06ef822e6e8e074c621dc1af7d9c88da9562f1",
+      "siting_config_hash": "b81f8bfc3fc87818ae0dcc7e0f3d79439ce0ae4170c16b1d2588b08c9ae1ff8b",
+      "k": "1",
+      "budget_assumed": "none",
+      "seed": "0",
+      "forced_sites": "S1,S2",
+      "disabled_sites": "none",
+      "weight_scale": "1000",
+      "weight_scale_rounding_error": "0.0",
+      "verification_tolerance": "1e-06",
+      "time_limit_s": "20.0",
+      "mip_rel_gap": "0.0",
+      "capacity_enabled": "false",
+      "capacity": "disabled",
+      "fixed_sites": "S2",
+      "excluded_candidates": "S1",
+      "stage1.status": "optimal",
+      "stage1.status_code": "0",
+      "stage1.message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "stage1.has_solution": "true",
+      "stage1.verified": "false",
+      "stage1.max_violation": "1.0",
+      "stage1.worst_constraint": "forced_site",
+      "stage1.mip_gap": "0.0",
+      "stage1.dual_bound": "-20000.0",
+      "stage1.node_count": "0",
+      "stage1.objective": "-20000.0",
+      "stage1.time_limit_s": "20.0",
+      "stage1.mip_rel_gap": "0.0",
+      "stage1.runtime_ms": "1.3608000008389354",
+      "assignment_source": "none",
+      "optimality": "no_solution",
+      "selection_source": "fixed_site_set"
+    },
+    "deltas": {
+      "coverage_ratio_before": 1.0,
+      "coverage_ratio_after": 0.0,
+      "coverage_ratio_delta": -1.0,
+      "covered_weight_before": 20.0,
+      "covered_weight_after": 0.0,
+      "covered_weight_delta": -20.0,
+      "weighted_mean_delivery_s_before": 10.0,
+      "weighted_mean_delivery_s_after": 0.0,
+      "weighted_mean_delivery_s_delta": -10.0,
+      "weighted_service_time_s_before": 200.0,
+      "weighted_service_time_s_after": 0.0,
+      "weighted_service_time_s_delta": -200.0,
+      "benefited_cell_count": 0.0,
+      "harmed_cell_count": 2.0,
+      "benefited_weight": 0.0,
+      "harmed_weight": 20.0,
+      "newly_covered_cell_count": 0.0,
+      "lost_cell_count": 2.0,
+      "improved_cell_count": 0.0,
+      "worsened_cell_count": 0.0,
+      "reassigned_cell_count": 0.0,
+      "failed_site_assigned_cell_count": 1.0,
+      "recovered_cell_count": 0.0,
+      "unrecoverable_cell_count": 1.0,
+      "recovered_weight": 0.0,
+      "unrecoverable_weight": 10.0,
+      "receiver_unavailable": 0.0,
+      "drones_migrated": 0.0,
+      "remaining_site_count": 1.0,
+      "proven_optimal": 0.0
+    }
+  },
+  "capacity_task_unit_mismatch": {
+    "population": 100,
+    "daily_orders_per_100": 4,
+    "release_window_s": 28800,
+    "capacity_expected_tasks": 1.3333333333333333,
+    "simulation_expected_tasks": 4.0,
+    "simulation_actual_tasks": 4
+  },
+  "quality_flag_admission": {
+    "passed": 108,
+    "passed_bad": 5,
+    "candidates": 60,
+    "candidates_bad": 4,
+    "receivers_bad": 5,
+    "candidate_bad_ids": [
+      "S-NL.IMBAG.Pand.0503100000022241-0-g2-s0-f23",
+      "S-NL.IMBAG.Pand.0503100000034152-0-g2-s0-f413",
+      "S-NL.IMBAG.Pand.0503100000035372-0-g2-s0-f293",
+      "S-NL.IMBAG.Pand.0503100000036531-0-g2-s0-f370"
+    ]
+  }
+}

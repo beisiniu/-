@@ -1,0 +1,31 @@
+{
+  "name": "lowair-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "description": "低空物流网络规划实验室 · 前端四工作台（React + TypeScript + Vite + deck.gl + ECharts）",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "serve": "node scripts/serve-dist.mjs",
+    "selftest": "vite build --ssr scripts/mock-selftest.ts --outDir .selftest --emptyOutDir && node .selftest/mock-selftest.js"
+  },
+  "dependencies": {
+    "@deck.gl/core": "9.4.2",
+    "@deck.gl/layers": "9.4.2",
+    "@deck.gl/react": "9.4.2",
+    "@deck.gl/widgets": "9.4.2",
+    "echarts": "6.1.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "typescript": "7.0.2",
+    "vite": "8.4.3"
+  }
+}

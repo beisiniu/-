@@ -1,0 +1,21 @@
+# 运行数据与本地环境（不随公开仓库分发）
+/data/
+/evidence/
+/.venv/
+/.toolchain/
+/.tmp/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.log
+
+# 前端
+frontend/node_modules/
+frontend/dist/
+frontend/.selftest/
+frontend/.env
+frontend/.env.local
+
+# 编辑器 / 系统
+.DS_Store
+Thumbs.db

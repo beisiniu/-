@@ -1,0 +1,243 @@
+{
+ "case": {
+  "case_id": "delft_500m_v1",
+  "bundle_hash": "10b365537c4126a284d6c931fbf910b040536ad1593a1cceb71f0620fd770c0d",
+  "buildings": 812,
+  "cells": 30,
+  "raw_pages": 17,
+  "quality": {
+   "building_count": 812,
+   "rejected_building_count": 0,
+   "roof_face_count": 0,
+   "site_candidate_count": 0,
+   "demand_cell_count": 30,
+   "unknown_population_cell_count": 1,
+   "no_receiver_cell_count": 0,
+   "missing_height_count": 0,
+   "duplicate_feature_count": 0,
+   "partial": false
+  }
+ },
+ "roofs": {
+  "roof_faces": 3760,
+  "sites_passed": 103,
+  "candidates": 60,
+  "receivers": 29,
+  "cells_without_receiver": 0
+ },
+ "network": {
+  "routes": 3440,
+  "edges": 1800,
+  "eligible_edges": 1244,
+  "runtime_ms": 3846.860599995125
+ },
+ "siting": {
+  "milp": {
+   "selected_sites": [
+    "S-NL.IMBAG.Pand.0503100000022155-0-g2-s0-f23",
+    "S-NL.IMBAG.Pand.0503100000029905-0-g2-s0-f240"
+   ],
+   "coverage_ratio": 0.8829022291441669,
+   "objective": {
+    "k": 2.0,
+    "total_weight": 3479.99996525419,
+    "covered_weight": 3072.499726744548,
+    "coverage_ratio": 0.8829022291441669,
+    "weighted_service_time_s": 797240.9467564825,
+    "weighted_mean_delivery_s": 259.47632796088,
+    "selected_site_count": 2.0,
+    "assignment_count": 24.0,
+    "stage1_objective_scaled": 3072500.0,
+    "weight_scale": 1000.0,
+    "weight_scale_rounding_error": 0.00047892975241848034,
+    "capacity_enabled": 0.0,
+    "seed": 0.0,
+    "stage2_objective_scaled": 797241003.6390432,
+    "coverage_upper_bound": 3072.5,
+    "coverage_upper_bound_scaled": 3072500.0,
+    "coverage_upper_bound_rounding_margin": 0.01436789257255441
+   },
+   "status": 0,
+   "mip_gap": 0.0
+  },
+  "greedy": {
+   "selected_sites": [
+    "S-NL.IMBAG.Pand.0503100000001752-0-g2-s0-f25",
+    "S-NL.IMBAG.Pand.0503100000022155-0-g2-s0-f23"
+   ],
+   "coverage_ratio": 0.8829022291441669,
+   "objective": {
+    "k": 2.0,
+    "total_weight": 3479.99996525419,
+    "covered_weight": 3072.499726744548,
+    "coverage_ratio": 0.8829022291441669,
+    "weighted_service_time_s": 833049.1786751231,
+    "weighted_mean_delivery_s": 271.13075761206863,
+    "selected_site_count": 2.0,
+    "assignment_count": 24.0,
+    "stage1_objective_scaled": 3072500.0,
+    "weight_scale": 1000.0,
+    "weight_scale_rounding_error": 0.00047892975241848034,
+    "capacity_enabled": 0.0,
+    "seed": 0.0
+   },
+   "status": 1,
+   "mip_gap": null
+  },
+  "random": {
+   "selected_sites": [
+    "S-NL.IMBAG.Pand.0503100000023259-0-g2-s0-f24",
+    "S-NL.IMBAG.Pand.0503100000026675-0-g2-s0-f51"
+   ],
+   "coverage_ratio": 0.8455459266325017,
+   "objective": {
+    "k": 2.0,
+    "total_weight": 3479.99996525419,
+    "covered_weight": 2942.499795301928,
+    "coverage_ratio": 0.8455459266325017,
+    "weighted_service_time_s": 829175.8522081287,
+    "weighted_mean_delivery_s": 281.7930025116782,
+    "selected_site_count": 2.0,
+    "assignment_count": 23.0,
+    "stage1_objective_scaled": 2942500.0,
+    "weight_scale": 1000.0,
+    "weight_scale_rounding_error": 0.00047892975241848034,
+    "capacity_enabled": 0.0,
+    "seed": 0.0
+   },
+   "status": 1,
+   "mip_gap": null
+  }
+ },
+ "decisions": {
+  "add_one": {
+   "kind": "add_one",
+   "deltas": {
+    "coverage_ratio_before": 0.8829022291441669,
+    "coverage_ratio_after": 0.9001437586538611,
+    "coverage_ratio_delta": 0.017241529509694153,
+    "covered_weight_before": 3072.499726744548,
+    "covered_weight_after": 3132.500248839213,
+    "covered_weight_delta": 60.00052209466503,
+    "weighted_mean_delivery_s_before": 259.47632796088,
+    "weighted_mean_delivery_s_after": 258.21597365161165,
+    "weighted_mean_delivery_s_delta": -1.2603543092683367,
+    "weighted_service_time_s_before": 797240.9467564825,
+    "weighted_service_time_s_after": 808861.6017179332,
+    "weighted_service_time_s_delta": 11620.654961450724,
+    "benefited_cell_count": 1.0,
+    "harmed_cell_count": 0.0,
+    "benefited_weight": 60.0005220946649,
+    "harmed_weight": 0.0,
+    "newly_covered_cell_count": 1.0,
+    "lost_cell_count": 0.0,
+    "improved_cell_count": 0.0,
+    "worsened_cell_count": 0.0,
+    "reassigned_cell_count": 0.0,
+    "candidates_evaluated": 58.0,
+    "incremental_proven_optimal": 1.0,
+    "replan_k": 3.0,
+    "replan_coverage_ratio": 0.9001437586538611,
+    "replan_coverage_ratio_delta": 0.017241529509694153,
+    "replan_covered_weight": 3132.500248839213,
+    "replan_covered_weight_delta": 60.00052209466503,
+    "replan_weighted_mean_delivery_s": 258.21597365161165,
+    "replan_weighted_mean_delivery_s_delta": -1.2603543092683367,
+    "replan_weighted_service_time_s": 808861.6017179332,
+    "replan_shared_sites_with_parent": 2.0,
+    "replan_proven_optimal": 1.0
+   }
+  },
+  "force_site": {
+   "kind": "force_site",
+   "deltas": {
+    "coverage_ratio_before": 0.8829022291441669,
+    "coverage_ratio_after": 0.8829022291441669,
+    "coverage_ratio_delta": 0.0,
+    "covered_weight_before": 3072.499726744548,
+    "covered_weight_after": 3072.499726744548,
+    "covered_weight_delta": 0.0,
+    "weighted_mean_delivery_s_before": 259.47632796088,
+    "weighted_mean_delivery_s_after": 271.13075761206863,
+    "weighted_mean_delivery_s_delta": 11.65442965118865,
+    "weighted_service_time_s_before": 797240.9467564825,
+    "weighted_service_time_s_after": 833049.1786751231,
+    "weighted_service_time_s_delta": 35808.23191864067,
+    "benefited_cell_count": 8.0,
+    "harmed_cell_count": 15.0,
+    "benefited_weight": 1079.998911517215,
+    "harmed_weight": 1862.5008837847133,
+    "newly_covered_cell_count": 0.0,
+    "lost_cell_count": 0.0,
+    "improved_cell_count": 8.0,
+    "worsened_cell_count": 15.0,
+    "reassigned_cell_count": 23.0,
+    "forced_site_already_selected": 0.0,
+    "proven_optimal": 1.0
+   }
+  },
+  "outage": {
+   "kind": "outage",
+   "deltas": {
+    "coverage_ratio_before": 0.8829022291441669,
+    "coverage_ratio_after": 0.8455459266325017,
+    "coverage_ratio_delta": -0.03735630251166522,
+    "covered_weight_before": 3072.499726744548,
+    "covered_weight_after": 2942.499795301928,
+    "covered_weight_delta": -129.99993144261998,
+    "weighted_mean_delivery_s_before": 259.47632796088,
+    "weighted_mean_delivery_s_after": 263.98089288760707,
+    "weighted_mean_delivery_s_delta": 4.504564926727085,
+    "weighted_service_time_s_before": 797240.9467564825,
+    "weighted_service_time_s_after": 776763.7232854039,
+    "weighted_service_time_s_delta": -20477.223471078556,
+    "benefited_cell_count": 0.0,
+    "harmed_cell_count": 1.0,
+    "benefited_weight": 0.0,
+    "harmed_weight": 129.99993144261975,
+    "newly_covered_cell_count": 0.0,
+    "lost_cell_count": 1.0,
+    "improved_cell_count": 0.0,
+    "worsened_cell_count": 0.0,
+    "reassigned_cell_count": 0.0,
+    "failed_site_assigned_cell_count": 1.0,
+    "recovered_cell_count": 0.0,
+    "unrecoverable_cell_count": 1.0,
+    "recovered_weight": 0.0,
+    "unrecoverable_weight": 129.99993144261975,
+    "receiver_unavailable": 0.0,
+    "drones_migrated": 0.0,
+    "remaining_site_count": 1.0,
+    "proven_optimal": 1.0
+   }
+  }
+ },
+ "simulation": {
+  "tasks": 142,
+  "events": 1299,
+  "metrics": {
+   "released": 142,
+   "not_released": 0,
+   "delivered": 126,
+   "on_time": 126,
+   "rejected": 16,
+   "overdue": 0,
+   "unfinished": 0,
+   "local_delivered": 17,
+   "flight_delivered": 109,
+   "completion_rate": 0.8873239436619719,
+   "on_time_rate": 0.8873239436619719,
+   "on_time_rate_of_delivered": 1.0,
+   "mean_delivery_s": 755.1737964821897,
+   "p90_delivery_s": 1477.018756043879,
+   "delivered_sample": 126,
+   "total_drones": 4,
+   "peak_queue": 6
+  }
+ },
+ "benchmark": {
+  "route_count": 13,
+  "all_passed": true,
+  "total_packages": 3129
+ }
+}

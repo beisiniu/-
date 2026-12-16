@@ -1,0 +1,652 @@
+{
+  "ok": true,
+  "export_id": "exp-20261214T182311Z-b42f1fdb",
+  "package_type": "recomputation_package",
+  "recompute_capable": true,
+  "report_only_runs": [
+    "decision-20261214T182046Z-b32128b4",
+    "decision-20261214T182047Z-37ad996f",
+    "decision-20261214T182047Z-bf8b454a",
+    "benchmark-20261214T182048Z-26cb7e5f",
+    "experiment-20261214T182049Z-d400f9c5"
+  ],
+  "case_bundle": "data/case_bundles/delft_500m_v1",
+  "tolerances": {
+    "siting_coverage_ratio_abs": 1e-06,
+    "siting_float_abs": 1e-06,
+    "simulation_float_abs": 1e-09,
+    "count_exact": 0.0,
+    "hash_exact": 0.0
+  },
+  "check_count": 87,
+  "failed_checks": [],
+  "checks": [
+    {
+      "name": "export:algorithm_versions.routing",
+      "expected": "routing-1.1.0",
+      "actual": "routing-1.1.0",
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "export:algorithm_versions.siting",
+      "expected": "siting_v1",
+      "actual": "siting_v1",
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "export:algorithm_versions.task_generator",
+      "expected": "lowair.simulation.tasks/1",
+      "actual": "lowair.simulation.tasks/1",
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "export:algorithm_versions.simulation_engine",
+      "expected": "lowair.simulation.engine/1",
+      "actual": "lowair.simulation.engine/1",
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "scenario:scn-20261214T182036Z-d0d84d48:snapshot_member_matches_manifest",
+      "expected": "980a100c4be15270e43eeb153294e33e23f155e0ee07c18d467e86924e0c5a5c",
+      "actual": "980a100c4be15270e43eeb153294e33e23f155e0ee07c18d467e86924e0c5a5c",
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "scenario:scn-20261214T182109Z-38d7c550:snapshot_member_matches_manifest",
+      "expected": "bb3d29018e8788a880cb64b135b0b35ff7e5b65726576302b97dc6cb19d13200",
+      "actual": "bb3d29018e8788a880cb64b135b0b35ff7e5b65726576302b97dc6cb19d13200",
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "scenario:scn-20261214T182036Z-d0d84d48:case_id",
+      "expected": "delft_500m_v1",
+      "actual": "delft_500m_v1",
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "scenario:scn-20261214T182036Z-d0d84d48:case_hash",
+      "expected": "10b365537c4126a284d6c931fbf910b040536ad1593a1cceb71f0620fd770c0d",
+      "actual": "10b365537c4126a284d6c931fbf910b040536ad1593a1cceb71f0620fd770c0d",
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "scenario:scn-20261214T182036Z-d0d84d48:candidate_set_hash",
+      "expected": "7e19be4fce8ba1cce3e38ac5cf9c1845034215bbaa87a46a53c2baa56be73651",
+      "actual": "7e19be4fce8ba1cce3e38ac5cf9c1845034215bbaa87a46a53c2baa56be73651",
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "scenario:scn-20261214T182036Z-d0d84d48:receiver_map_hash",
+      "expected": "dc95e7f11a1c8e3352769fc4361b816d61876fe8f6d5d0134da183279a4b4ed8",
+      "actual": "dc95e7f11a1c8e3352769fc4361b816d61876fe8f6d5d0134da183279a4b4ed8",
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "scenario:scn-20261214T182109Z-38d7c550:case_id",
+      "expected": "delft_500m_v1",
+      "actual": "delft_500m_v1",
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "scenario:scn-20261214T182109Z-38d7c550:case_hash",
+      "expected": "10b365537c4126a284d6c931fbf910b040536ad1593a1cceb71f0620fd770c0d",
+      "actual": "10b365537c4126a284d6c931fbf910b040536ad1593a1cceb71f0620fd770c0d",
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "scenario:scn-20261214T182109Z-38d7c550:candidate_set_hash",
+      "expected": "7e19be4fce8ba1cce3e38ac5cf9c1845034215bbaa87a46a53c2baa56be73651",
+      "actual": "7e19be4fce8ba1cce3e38ac5cf9c1845034215bbaa87a46a53c2baa56be73651",
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "scenario:scn-20261214T182109Z-38d7c550:receiver_map_hash",
+      "expected": "dc95e7f11a1c8e3352769fc4361b816d61876fe8f6d5d0134da183279a4b4ed8",
+      "actual": "dc95e7f11a1c8e3352769fc4361b816d61876fe8f6d5d0134da183279a4b4ed8",
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "network:network-20261214T182037Z-3dacc5b6:candidate_count",
+      "expected": 60,
+      "actual": 60,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "network:network-20261214T182037Z-3dacc5b6:candidate_ids",
+      "expected": "f3454c8e3719aa4aa798a308fcf714bb997ff0538fb750f121de789878920534",
+      "actual": "f3454c8e3719aa4aa798a308fcf714bb997ff0538fb750f121de789878920534",
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "network:network-20261214T182037Z-3dacc5b6:receiver_count",
+      "expected": 29,
+      "actual": 29,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "network:network-20261214T182037Z-3dacc5b6:receiver_ids",
+      "expected": "f5c255f8e076b744826f63882e244595ff2219b8845fb9126e62e00ee82a638c",
+      "actual": "f5c255f8e076b744826f63882e244595ff2219b8845fb9126e62e00ee82a638c",
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "network:network-20261214T182037Z-3dacc5b6:route_count",
+      "expected": 3440,
+      "actual": 3440,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "network:network-20261214T182037Z-3dacc5b6:route_signature",
+      "expected": "d61da134801067c2e9c6f590876d810b08cc32ee5ba8889e18b42a93fa7fc549",
+      "actual": "d61da134801067c2e9c6f590876d810b08cc32ee5ba8889e18b42a93fa7fc549",
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "network:network-20261214T182037Z-3dacc5b6:edge_count",
+      "expected": 1800,
+      "actual": 1800,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "network:network-20261214T182037Z-3dacc5b6:eligible_edge_count",
+      "expected": 1244,
+      "actual": 1244,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "network:network-20261214T182037Z-3dacc5b6:edge_signature",
+      "expected": "ccf46f0316725132976151ea2e2810ae3ab701d8bf92b6edf81d750a44e9763f",
+      "actual": "ccf46f0316725132976151ea2e2810ae3ab701d8bf92b6edf81d750a44e9763f",
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "siting:siting-20261214T182042Z-2fee2052:selected_sites",
+      "expected": [
+        "S-NL.IMBAG.Pand.0503100000023259-0-g2-s0-f24",
+        "S-NL.IMBAG.Pand.0503100000026675-0-g2-s0-f51"
+      ],
+      "actual": [
+        "S-NL.IMBAG.Pand.0503100000023259-0-g2-s0-f24",
+        "S-NL.IMBAG.Pand.0503100000026675-0-g2-s0-f51"
+      ],
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "siting:siting-20261214T182042Z-2fee2052:coverage_ratio",
+      "expected": 0.8455459266325017,
+      "actual": 0.8455459266325017,
+      "within_tolerance": true,
+      "tolerance": 1e-06
+    },
+    {
+      "name": "siting:siting-20261214T182042Z-2fee2052:assignment_count",
+      "expected": 23,
+      "actual": 23,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "siting:siting-20261214T182043Z-d649a91f:selected_sites",
+      "expected": [
+        "S-NL.IMBAG.Pand.0503100000001752-0-g2-s0-f25",
+        "S-NL.IMBAG.Pand.0503100000022155-0-g2-s0-f23"
+      ],
+      "actual": [
+        "S-NL.IMBAG.Pand.0503100000001752-0-g2-s0-f25",
+        "S-NL.IMBAG.Pand.0503100000022155-0-g2-s0-f23"
+      ],
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "siting:siting-20261214T182043Z-d649a91f:coverage_ratio",
+      "expected": 0.8829022291441669,
+      "actual": 0.8829022291441669,
+      "within_tolerance": true,
+      "tolerance": 1e-06
+    },
+    {
+      "name": "siting:siting-20261214T182043Z-d649a91f:assignment_count",
+      "expected": 24,
+      "actual": 24,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "siting:siting-20261214T182044Z-4b879b57:selected_sites",
+      "expected": [
+        "S-NL.IMBAG.Pand.0503100000022155-0-g2-s0-f23",
+        "S-NL.IMBAG.Pand.0503100000029905-0-g2-s0-f240"
+      ],
+      "actual": [
+        "S-NL.IMBAG.Pand.0503100000022155-0-g2-s0-f23",
+        "S-NL.IMBAG.Pand.0503100000029905-0-g2-s0-f240"
+      ],
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "siting:siting-20261214T182044Z-4b879b57:coverage_ratio",
+      "expected": 0.8829022291441669,
+      "actual": 0.8829022291441669,
+      "within_tolerance": true,
+      "tolerance": 1e-06
+    },
+    {
+      "name": "siting:siting-20261214T182044Z-4b879b57:assignment_count",
+      "expected": 24,
+      "actual": 24,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "siting:siting-20261214T182045Z-37d9538c:selected_sites",
+      "expected": [],
+      "actual": [],
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "siting:siting-20261214T182045Z-37d9538c:coverage_ratio",
+      "expected": 0.0,
+      "actual": 0.0,
+      "within_tolerance": true,
+      "tolerance": 1e-06
+    },
+    {
+      "name": "siting:siting-20261214T182045Z-37d9538c:assignment_count",
+      "expected": 0,
+      "actual": 0,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "task_set:task_set-20261214T182110Z-f0633f24:content_hash",
+      "expected": "5ecf98b9d96350ce59857d61f435c8ba0c5ac40bd38514448f662915e6a3be10",
+      "actual": "5ecf98b9d96350ce59857d61f435c8ba0c5ac40bd38514448f662915e6a3be10",
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "task_set:task_set-20261214T182110Z-f0633f24:task_set_id",
+      "expected": "TS-5ecf98b9d96350ce",
+      "actual": "TS-5ecf98b9d96350ce",
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "task_set:task_set-20261214T182110Z-f0633f24:regenerated_hash",
+      "expected": "5ecf98b9d96350ce59857d61f435c8ba0c5ac40bd38514448f662915e6a3be10",
+      "actual": "5ecf98b9d96350ce59857d61f435c8ba0c5ac40bd38514448f662915e6a3be10",
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "task_set:task_set-20261214T182110Z-f0633f24:regenerated_task_set_id",
+      "expected": "TS-5ecf98b9d96350ce",
+      "actual": "TS-5ecf98b9d96350ce",
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "simulation:simulation-20261214T182045Z-1d06c1c1:metrics.released",
+      "expected": 142,
+      "actual": 142,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "simulation:simulation-20261214T182045Z-1d06c1c1:metrics.delivered",
+      "expected": 126,
+      "actual": 126,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "simulation:simulation-20261214T182045Z-1d06c1c1:metrics.on_time",
+      "expected": 126,
+      "actual": 126,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "simulation:simulation-20261214T182045Z-1d06c1c1:metrics.rejected",
+      "expected": 16,
+      "actual": 16,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "simulation:simulation-20261214T182045Z-1d06c1c1:metrics.overdue",
+      "expected": 0,
+      "actual": 0,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "simulation:simulation-20261214T182045Z-1d06c1c1:metrics.unfinished",
+      "expected": 0,
+      "actual": 0,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "simulation:simulation-20261214T182045Z-1d06c1c1:metrics.local_delivered",
+      "expected": 17,
+      "actual": 17,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "simulation:simulation-20261214T182045Z-1d06c1c1:metrics.flight_delivered",
+      "expected": 109,
+      "actual": 109,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "simulation:simulation-20261214T182045Z-1d06c1c1:metrics.completion_rate",
+      "expected": 0.8873239436619719,
+      "actual": 0.8873239436619719,
+      "within_tolerance": true,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "simulation:simulation-20261214T182045Z-1d06c1c1:metrics.on_time_rate",
+      "expected": 0.8873239436619719,
+      "actual": 0.8873239436619719,
+      "within_tolerance": true,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "simulation:simulation-20261214T182045Z-1d06c1c1:metrics.mean_delivery_s",
+      "expected": 755.1737964821897,
+      "actual": 755.1737964821897,
+      "within_tolerance": true,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "simulation:simulation-20261214T182045Z-1d06c1c1:metrics.p90_delivery_s",
+      "expected": 1477.018756043879,
+      "actual": 1477.018756043879,
+      "within_tolerance": true,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "simulation:simulation-20261214T182045Z-1d06c1c1:metrics.peak_queue",
+      "expected": 6,
+      "actual": 6,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "simulation:simulation-20261214T182045Z-1d06c1c1:metrics.total_drones",
+      "expected": 4,
+      "actual": 4,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "simulation:simulation-20261214T182045Z-1d06c1c1:metrics.not_released",
+      "expected": 0,
+      "actual": 0,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "simulation:simulation-20261214T182045Z-1d06c1c1:event_count",
+      "expected": 1299,
+      "actual": 1299,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "simulation:simulation-20261214T182047Z-81cae37a:metrics.released",
+      "expected": 142,
+      "actual": 142,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "simulation:simulation-20261214T182047Z-81cae37a:metrics.delivered",
+      "expected": 121,
+      "actual": 121,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "simulation:simulation-20261214T182047Z-81cae37a:metrics.on_time",
+      "expected": 121,
+      "actual": 121,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "simulation:simulation-20261214T182047Z-81cae37a:metrics.rejected",
+      "expected": 21,
+      "actual": 21,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "simulation:simulation-20261214T182047Z-81cae37a:metrics.overdue",
+      "expected": 0,
+      "actual": 0,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "simulation:simulation-20261214T182047Z-81cae37a:metrics.unfinished",
+      "expected": 0,
+      "actual": 0,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "simulation:simulation-20261214T182047Z-81cae37a:metrics.local_delivered",
+      "expected": 12,
+      "actual": 12,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "simulation:simulation-20261214T182047Z-81cae37a:metrics.flight_delivered",
+      "expected": 109,
+      "actual": 109,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "simulation:simulation-20261214T182047Z-81cae37a:metrics.completion_rate",
+      "expected": 0.852112676056338,
+      "actual": 0.852112676056338,
+      "within_tolerance": true,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "simulation:simulation-20261214T182047Z-81cae37a:metrics.on_time_rate",
+      "expected": 0.852112676056338,
+      "actual": 0.852112676056338,
+      "within_tolerance": true,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "simulation:simulation-20261214T182047Z-81cae37a:metrics.mean_delivery_s",
+      "expected": 779.8703506057245,
+      "actual": 779.8703506057245,
+      "within_tolerance": true,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "simulation:simulation-20261214T182047Z-81cae37a:metrics.p90_delivery_s",
+      "expected": 1479.922968935709,
+      "actual": 1479.922968935709,
+      "within_tolerance": true,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "simulation:simulation-20261214T182047Z-81cae37a:metrics.peak_queue",
+      "expected": 6,
+      "actual": 6,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "simulation:simulation-20261214T182047Z-81cae37a:metrics.total_drones",
+      "expected": 2,
+      "actual": 2,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "simulation:simulation-20261214T182047Z-81cae37a:metrics.not_released",
+      "expected": 0,
+      "actual": 0,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "simulation:simulation-20261214T182047Z-81cae37a:event_count",
+      "expected": 1289,
+      "actual": 1289,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "simulation:simulation-20261214T182110Z-5548d116:metrics.released",
+      "expected": 142,
+      "actual": 142,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "simulation:simulation-20261214T182110Z-5548d116:metrics.delivered",
+      "expected": 126,
+      "actual": 126,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "simulation:simulation-20261214T182110Z-5548d116:metrics.on_time",
+      "expected": 126,
+      "actual": 126,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "simulation:simulation-20261214T182110Z-5548d116:metrics.rejected",
+      "expected": 16,
+      "actual": 16,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "simulation:simulation-20261214T182110Z-5548d116:metrics.overdue",
+      "expected": 0,
+      "actual": 0,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "simulation:simulation-20261214T182110Z-5548d116:metrics.unfinished",
+      "expected": 0,
+      "actual": 0,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "simulation:simulation-20261214T182110Z-5548d116:metrics.local_delivered",
+      "expected": 17,
+      "actual": 17,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "simulation:simulation-20261214T182110Z-5548d116:metrics.flight_delivered",
+      "expected": 109,
+      "actual": 109,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "simulation:simulation-20261214T182110Z-5548d116:metrics.completion_rate",
+      "expected": 0.8873239436619719,
+      "actual": 0.8873239436619719,
+      "within_tolerance": true,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "simulation:simulation-20261214T182110Z-5548d116:metrics.on_time_rate",
+      "expected": 0.8873239436619719,
+      "actual": 0.8873239436619719,
+      "within_tolerance": true,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "simulation:simulation-20261214T182110Z-5548d116:metrics.mean_delivery_s",
+      "expected": 755.1737964821897,
+      "actual": 755.1737964821897,
+      "within_tolerance": true,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "simulation:simulation-20261214T182110Z-5548d116:metrics.p90_delivery_s",
+      "expected": 1477.018756043879,
+      "actual": 1477.018756043879,
+      "within_tolerance": true,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "simulation:simulation-20261214T182110Z-5548d116:metrics.peak_queue",
+      "expected": 6,
+      "actual": 6,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "simulation:simulation-20261214T182110Z-5548d116:metrics.total_drones",
+      "expected": 4,
+      "actual": 4,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "simulation:simulation-20261214T182110Z-5548d116:metrics.not_released",
+      "expected": 0,
+      "actual": 0,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    },
+    {
+      "name": "simulation:simulation-20261214T182110Z-5548d116:event_count",
+      "expected": 1299,
+      "actual": 1299,
+      "within_tolerance": true,
+      "tolerance": 0.0
+    }
+  ]
+}

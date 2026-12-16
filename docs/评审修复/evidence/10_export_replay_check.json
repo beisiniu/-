@@ -1,0 +1,49 @@
+{
+  "display_manifest_status": 200,
+  "display_tile_status": 200,
+  "display_tile_sha_ok": true,
+  "export_status": 201,
+  "export": {
+    "export_id": "exp-20261214T182311Z-b42f1fdb",
+    "package_type": "recomputation_package",
+    "recompute_capable": true,
+    "missing_for_recompute": [],
+    "report_only_runs": [
+      "decision-20261214T182046Z-b32128b4",
+      "decision-20261214T182047Z-37ad996f",
+      "decision-20261214T182047Z-bf8b454a",
+      "benchmark-20261214T182048Z-26cb7e5f",
+      "experiment-20261214T182049Z-d400f9c5"
+    ],
+    "file_count": 160
+  },
+  "manifest": {
+    "package_type": "recomputation_package",
+    "recompute_capable": true,
+    "run_ids": 15,
+    "report_only_runs": [
+      "decision-20261214T182046Z-b32128b4",
+      "decision-20261214T182047Z-37ad996f",
+      "decision-20261214T182047Z-bf8b454a",
+      "benchmark-20261214T182048Z-26cb7e5f",
+      "experiment-20261214T182049Z-d400f9c5"
+    ],
+    "members": 159
+  },
+  "replay_exit": 0,
+  "replay_runtime_s": 10.35,
+  "replay_stderr": "",
+  "replay_stdout": "",
+  "replay": {
+    "ok": true,
+    "check_count": 87,
+    "failed_checks": [],
+    "report_only_runs": [
+      "decision-20261214T182046Z-b32128b4",
+      "decision-20261214T182047Z-37ad996f",
+      "decision-20261214T182047Z-bf8b454a",
+      "benchmark-20261214T182048Z-26cb7e5f",
+      "experiment-20261214T182049Z-d400f9c5"
+    ]
+  }
+}
