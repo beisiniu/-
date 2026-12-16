@@ -161,6 +161,8 @@ cd frontend && npm run typecheck && npm run build && npm run selftest
 
 评审修复终验时的原始命令（Git Bash）：`PYTHONDONTWRITEBYTECODE=1 ./.venv/Scripts/python.exe -m pytest tests -p no:cacheprovider -o addopts="" -q`，结果 `838 passed, 1 skipped`。
 
+> 注：该结果是完整开发目录（含 `evidence/` 原始样片缓存，未随本仓库发布）下的口径；克隆本仓库后运行同一命令，约 40 余条依赖 `evidence/` 样片的数据层/校验测试会因缺少样片报错，属预期，其余测试通过。
+
 ## 文档索引
 
 | 文档 | 内容 |
